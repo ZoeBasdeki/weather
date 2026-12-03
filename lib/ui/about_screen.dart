@@ -43,8 +43,9 @@ class AboutScreen extends StatelessWidget {
                 leading: Icon(Icons.lock_outline),
                 title: Text('No account, no ads, no tracking'),
                 subtitle: Text(
-                  'Your approximate location and searches are sent only to Open-Meteo to '
-                  'get the forecast. Saved cities and cached forecasts stay on your phone.',
+                  'Location is only used if you choose "Use my location". Your approximate '
+                  'location and searches are sent only to Open-Meteo to get the forecast. '
+                  'Saved cities and cached forecasts stay on your phone.',
                 ),
               ),
               ListTile(

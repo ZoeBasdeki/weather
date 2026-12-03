@@ -1,0 +1,1 @@
+Location is now your choice: on first start, Weather Z offers city search first and only asks for your location if you tap "Use my location". You can turn "My location" on or off any time from the menu.

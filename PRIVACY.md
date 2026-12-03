@@ -1,6 +1,6 @@
 # Weather Z – Privacy Policy
 
-Effective date: 13 November 2026
+Effective date: 1 December 2026
 
 Weather Z is a free weather app for Android. It has no ads, no accounts, no analytics and no
 tracking. This policy explains what data the app uses and where it goes.
@@ -10,11 +10,13 @@ tracking. This policy explains what data the app uses and where it goes.
 The app talks to one service only: **Open-Meteo** (open-meteo.com), which provides the weather
 data.
 
-- **Your location.** When you use "My location", the app reads your device's approximate
-  location (it never asks for precise location) and sends those coordinates to the
-  Open-Meteo forecast API to get the weather for that place. Location is used only while the
-  app is open; the app never reads it in the background. You can deny the permission and
-  use city search instead.
+- **Your location.** Location is off until you choose it. On first start the app offers city
+  search first and "Use my location" second, and it only asks for the location permission
+  after you tap "Use my location". Then it reads your device's approximate location (it never
+  asks for precise location) and sends those coordinates to the Open-Meteo forecast API to get
+  the weather for that place. Location is used only while the app is open; the app never reads
+  it in the background. You can turn "My location" off at any time from the menu, which also
+  deletes the last saved location fix.
 - **City searches.** When you search for a city, the text you type is sent to the Open-Meteo
   geocoding API to find matching places.
 - **Saved cities.** To get their forecasts, the app sends the coordinates of your saved
@@ -50,9 +52,10 @@ Weather Z was made by a child, and it is for everyone, children included. It wor
 for every age: no accounts, no ads, no chat with other people, no in-app purchases, and no
 analytics or tracking. The developer receives no data from anyone, including children.
 
-If a child uses "My location", the phone's approximate location (accurate to a few kilometres)
-is sent to Open-Meteo only to get the forecast, as described above. Parents who prefer that it
-isn't can deny the location permission; the app then works with cities added by name.
+The app does not use location unless "Use my location" is chosen. If a child chooses it, the
+phone's approximate location (accurate to a few kilometres) is sent to Open-Meteo only to get
+the forecast, as described above. Parents who prefer that it isn't can turn "My location" off
+in the menu or deny the location permission; the app then works with cities added by name.
 
 ## Changes
 

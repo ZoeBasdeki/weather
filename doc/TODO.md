@@ -17,9 +17,11 @@ daily on the real phone.
    **Status 2026-11-13:** app created in Play Console, all App content forms done, closed
    testing release 1.0.2 (3) sent to Google for review. Target audience is ages 6+ (mixed
    audience, Families policy applies; privacy policy updated to match). Not in Teacher Approved.
-   Next: when review passes, share the opt-in link with testers; 14 days after 12+ are opted
-   in, apply for production access. Possible update: ask before using location and offer city
-   search first (children's-privacy safety).
+   Closed test published 2026-11-14; all three production checks passed.
+   **Status 2026-12-01:** production access applied for (Google says usually 7 days or less;
+   the answer comes by email). Version 1.0.3+4 adds the location choice screen (see Features).
+   Next: build the 1.0.3 AAB, upload it to closed testing too, and when access is granted,
+   create the production release with it.
 4. **Play Console** (done together in the browser):
    - Create the app: free, "App", default language.
    - Upload `build/app/outputs/bundle/release/app-release.aab` to a **Closed testing**
@@ -71,14 +73,12 @@ daily on the real phone.
       Firestore?
 
 ### Features
-- [ ] **Ask before using location (children's privacy).** The app's target audience is ages 6+,
-      so Google's Families policy and children's privacy laws (COPPA, GDPR) apply. Approximate
-      location of a child sent to Open-Meteo counts as a child's personal data. On first launch,
-      show a friendly choice screen instead of requesting the permission straight away:
-      "Search for a city" first, "Use my location" second, with one line saying the location is
-      approximate and only used to get the weather. Only request `ACCESS_COARSE_LOCATION` after
-      the user taps "Use my location". Remember the choice, and let them switch later from the
-      drawer. Mention the change in the privacy policy and the release notes.
+- [x] **Ask before using location (children's privacy).** Done in 1.0.3: with no pages,
+      `WelcomeView` offers "Search for a city" first and "Use my location" second; permission is
+      only requested once the "My location" page exists. The choice is stored as
+      `location.enabled`; updates from older versions keep the page if permission was already
+      granted. Turn off from the drawer or the app bar (this also deletes the cached last fix).
+      Privacy policy, About text, store description and `changelogs/4.txt` updated.
 - [ ] Reverse geocoding so the GPS location shows a place name instead of "My location"
       (Open-Meteo has no reverse geocoding; use the `geocoding` package or Nominatim).
 - [x] App launcher icon (`flutter_launcher_icons`, sources in `assets/icon/`).

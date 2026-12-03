@@ -15,6 +15,7 @@ class SavedPlacesService {
 
   static const _kPlaces = 'saved.places';
   static const _kLastShown = 'saved.lastShown';
+  static const _kUseLocation = 'location.enabled';
 
   Future<List<Place>> load() async {
     try {
@@ -44,6 +45,24 @@ class SavedPlacesService {
       await _prefs.setString(_kLastShown, placeId);
     } catch (_) {
       // Only a convenience; not worth surfacing.
+    }
+  }
+
+  /// Whether the user chose to show a "My location" page, or null if they
+  /// haven't chosen yet (a fresh install, or an update from before 1.0.3).
+  Future<bool?> loadUseLocation() async {
+    try {
+      return await _prefs.getBool(_kUseLocation);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<void> saveUseLocation(bool enabled) async {
+    try {
+      await _prefs.setBool(_kUseLocation, enabled);
+    } catch (_) {
+      // Worst case the choice is asked again on the next start.
     }
   }
 }

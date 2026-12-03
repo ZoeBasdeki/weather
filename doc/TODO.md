@@ -20,8 +20,9 @@ daily on the real phone.
    Closed test published 2026-11-14; all three production checks passed.
    **Status 2026-12-01:** production access applied for (Google says usually 7 days or less;
    the answer comes by email). Version 1.0.3+4 adds the location choice screen (see Features).
-   Next: build the 1.0.3 AAB, upload it to closed testing too, and when access is granted,
-   create the production release with it.
+   **Status 2026-12-03:** production access granted. Production release 4 (1.0.3), all
+   countries, and the new store description sent for review (managed publishing is off, so it
+   goes live automatically once approved).
 4. **Play Console** (done together in the browser):
    - Create the app: free, "App", default language.
    - Upload `build/app/outputs/bundle/release/app-release.aab` to a **Closed testing**

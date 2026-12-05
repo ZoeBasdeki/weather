@@ -31,10 +31,8 @@ daily on the real phone.
      dashboard actually shows the 12-tester rule for this account.
    - App content forms. The answers are drafted under "Publishing" below.
    - After the test, apply for production access, then publish.
-5. **Optional, decide first:** the commit author email (Nektarios's personal email) is
-   visible in the public git history. Options:
-   - Rewrite history to a GitHub noreply address. This needs a force-push.
-   - Leave it as it is. In either case, set a noreply address for future commits.
+5. ~~**Commit author email.**~~ Done 2026-12-03: history rewritten so every commit uses the
+   public app email (opapasopaxys@pm.me), and this repo's `user.email` is set to it.
 6. **Later:** Greek app translation; F-Droid (see below); the features and tech items below.
 
 ## To do
